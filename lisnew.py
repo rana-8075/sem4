@@ -1,0 +1,16 @@
+list1=[1,2,3,4,5]
+print(len(list1))
+print(max(list1))
+print(min(list1))
+print(sum(list1))
+list1.append(6)
+print(list1)
+list1.append(7)
+print(list1)
+list1.insert(1,15)
+print(list1)
+list1.insert(2,15)
+print(list1)
+list1.remove(15)
+print(list1)
+
